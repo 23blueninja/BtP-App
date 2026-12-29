@@ -55,6 +55,9 @@ npm run build      # static site in dist/ (deployable to GitHub Pages or any sta
 
 ## Updating to a new rules revision
 
+Adding new classes, spells, items and so on: see
+[docs/ADDING-CONTENT.md](docs/ADDING-CONTENT.md).
+
 The app reads the rules straight from the Homebrewery source, so most updates
 are a re-parse:
 
